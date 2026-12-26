@@ -35,7 +35,15 @@ The tests cover validation, transformation, quality assessment, persistence, rej
 
 ![Monitoring Dashboard](imgs/Dashboard_OpenGovFramework.jpg)
 
-![Rejection Audit Log](imgs/audit_log.png)
+![Rejection Audit Log](img/audit_log.png)
+
+## Clean Installation Verification
+
+The framework was cloned from its public GitHub repository and executed in a newly created Python virtual environment.
+
+The multi-source demonstration reproduced the original integration results: 14 processed records, 10 accepted records, 4 rejected records and an average quality score of 96.67%.
+
+Repeated execution preserved the ten accepted records while accumulating rejection events, confirming duplicate prevention and historical audit retention under the tested conditions.
 
 ## Conclusion
 
