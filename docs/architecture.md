@@ -2,7 +2,7 @@
 
 OpenGov follows a modular, configuration-driven architecture that separates data extraction, transformation, validation, quality assessment and persistence.
 
-![System Architecture](img/architecture.svg)
+![System Architecture](img/OpenGov.drawio.svg)
 
 ## Extraction Layer
 
