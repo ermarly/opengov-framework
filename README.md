@@ -79,7 +79,7 @@ python -m ruff check .
 ```
 ## Dashboard
 
-![OpenGov Dashboard](docs/img/dashboard.jpg)
+![OpenGov Dashboard](docs/img/Dashboard_OpenGovFramework.jpg)
 
 ## Limitations
 
