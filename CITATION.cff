@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "OpenGov Framework: Bridging Fragmented Public Data"
+type: software
+authors:
+  - given-names: "Ermarly"
+    family-names: "Berrios"
+    orcid: "https://orcid.org/0009-0004-8504-018X"
+version: "0.1.0"
+date-released: "2026-12-26"
+repository-code: "https://github.com/ermarly/opengov-framework"
+license: Apache-2.0
+abstract: "A configuration-driven interoperability framework for integrating heterogeneous public data in environments with limited digital infrastructure."
+keywords:
+  - data interoperability
+  - public administration
+  - data quality
+  - digital government
+  - ETL
+  - open government
